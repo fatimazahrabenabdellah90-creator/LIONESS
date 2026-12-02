@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIONESS | متجر الأناقة والعصرية</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #120d0a;
+      --bg-card: #1e1611;
+      --gold: #d4af37;
+      --gold-light: #f3e5ab;
+      --amber: #b87333;
+      --text-light: #f8f4ef;
+      --text-muted: #c2b5a8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(212, 175, 55, 0.08) 0%, transparent 25%),
+        radial-gradient(circle at 85% 75%, rgba(184, 115, 51, 0.1) 0%, transparent 30%);
+      min-height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1b120c 0%, #2c1d13 50%, #1b120c 100%);
+      border-bottom: 2px solid var(--gold);
+      padding: 1rem 5%;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: 3px;
+      background: linear-gradient(to right, var(--gold), var(--gold-light), var(--gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .controls {
+      display: flex;
+      gap: 0.75rem;
+      align-items: center;
+    }
+
+    select {
+      background: var(--bg-card);
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      padding: 0.45rem 0.8rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 3.5rem 5% 2.5rem;
+      background:
+        radial-gradient(ellipse at center, rgba(212, 175, 55, 0.14) 0%, transparent 70%);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .hero h1 {
+      font-size: 2.3rem;
+      color: var(--gold-light);
+      margin-bottom: 0.8rem;
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      max-width: 650px;
+      margin: 0 auto 1.5rem;
+      font-size: 1.05rem;
+      line-height: 1.7;
+    }
+
+    .payment-banner {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.12);
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 0.6rem 1.2rem;
+      border-radius: 30px;
+      font-size: 0.92rem;
+      font-weight: 600;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 2.5rem auto;
+      padding: 0 5%;
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      color: var(--gold);
+      margin-bottom: 1.5rem;
+      border-right: 4px solid var(--gold);
+      padding-right: 0.8rem;
+    }
+
+    html[dir="ltr"] .section-title {
+      border-right: none;
+      border-left: 4px solid var(--gold);
+      padding-right: 0;
+      padding-left: 0.8rem;
+    }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(265px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .card {
+      background: var(--bg-card);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      border-color: var(--gold);
+    }
+
+    .card img {
+      width: 100%;
+      height: 230px;
+      object-fit: cover;
+      background: #2a1f18;
+    }
+
+    .card-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+    }
+
+    .card-title {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-light);
+      margin-bottom: 0.5rem;
+    }
+
+    .card-desc {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 1rem;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: auto;
+      padding-top: 0.8rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .price {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--gold);
+    }
+
+    .btn-order {
+      background: linear-gradient(135deg, var(--gold), var(--amber));
+      color: #120d0a;
+      border: none;
+      padding: 0.6rem 1.1rem;
+      border-radius: 10px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+    .btn-order:hover {
+      opacity: 0.9;
+    }
+
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.8);
+      z-index: 200;
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+    }
+
+    .modal.active {
+      display: flex;
+    }
+
+    .modal-content {
+      background: var(--bg-card);
+      border: 1px solid var(--gold);
+      border-radius: 16px;
+      max-width: 450px;
+      width: 100%;
+      padding: 1.8rem;
+      position: relative;
+    }
+
+    .close-btn {
+      position: absolute;
+      top: 1rem;
+      left: 1rem;
+      background: none;
+      border: none;
+      color: var(--text-muted);
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+    html[dir="ltr"] .close-btn {
+      left: auto;
+      right: 1rem;
+    }
+
+    .modal h3 {
+      color: var(--gold-light);
+      margin-bottom: 1rem;
+      font-size: 1.3rem;
+    }
+
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.35rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .form-group input, .form-group select {
+      width: 100%;
+      padding: 0.65rem;
+      border-radius: 8px;
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      background: var(--bg-dark);
+      color: var(--text-light);
+    }
+
+    .payment-note {
+      background: rgba(212, 175, 55, 0.1);
+      border-right: 3px solid var(--gold);
+      padding: 0.7rem;
+      font-size: 0.85rem;
+      color: var(--gold-light);
+      margin-bottom: 1.2rem;
+      line-height: 1.5;
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: #25D366;
+      color: #fff;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 10px;
+      font-size: 1rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem 5%;
+      margin-top: 3rem;
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="brand">LIONESS</div>
+    <div class="controls">
+      <select id="langSelect" onchange="changeLang(this.value)">
+        <option value="ar">العربية</option>
+        <option value="fr">Français</option>
+        <option value="en">English</option>
+      </select>
+      <select id="currencySelect" onchange="changeCurrency(this.value)">
+        <option value="MAD">MAD (درهم)</option>
+        <option value="USD">USD ($)</option>
+        <option value="EUR">EUR (€)</option>
+        <option value="QAR">QAR (ريال)</option>
+      </select>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h1 id="heroTitle">مرحباً بك في متجر LIONESS</h1>
+    <p id="heroSubtitle">تشكيلة مختارة بعناية من المنتجات العصرية والأنيقة مع توصيل دولي مباشر إلى باب منزلك.</p>
+    <div class="payment-banner" id="paymentBanner">
+      💳 الطلب عبر واتساب • الدفع المسبق عبر التحويل البنكي (CIH Bank) أو PayPal / تحويل دولي
+    </div>
+  </section>
+
+  <div class="container">
+    <h2 class="section-title" id="catalogTitle">منتجاتنا المميزة</h2>
+    <div class="products-grid" id="productsGrid"></div>
+  </div>
+
+  <div class="modal" id="orderModal">
+    <div class="modal-content">
+      <button class="close-btn" onclick="closeModal()">&times;</button>
+      <h3 id="modalTitle">إتمام الطلب عبر واتساب</h3>
+      <div class="form-group">
+        <label id="lblProduct">المنتج المختار</label>
+        <input type="text" id="selectedProduct" readonly />
+      </div>
+      <div class="form-group">
+        <label id="lblName">الاسم الكامل</label>
+        <input type="text" id="custName" placeholder="الاسم واللقب" required />
+      </div>
+      <div class="form-group">
+        <label id="lblCity">المدينة والدولة</label>
+        <input type="text" id="custCity" placeholder="مثال: الرباط، المغرب / الدوحة، قطر" required />
+      </div>
+      <div class="form-group">
+        <label id="lblAddress">العنوان الكامل</label>
+        <input type="text" id="custAddress" placeholder="الحي، الشارع، رقم المنزل" required />
+      </div>
+      <div class="form-group">
+        <label id="lblPayMethod">طريقة الدفع المفضلة</label>
+        <select id="payMethod">
+          <option value="Virement Bancaire (CIH Bank)">تحويل بنكي (CIH Bank - المغرب)</option>
+          <option value="PayPal / Virement International">PayPal / تحويل دولي (IBAN)</option>
+        </select>
+      </div>
+      <div class="payment-note" id="modalNote">
+        ملاحظة: بعد إرسال الطلب في واتساب، سنزودك ببيانات الحساب (RIB / IBAN / PayPal) لتأكيد الدفع وشحن طلبك فوراً.
+      </div>
+      <button class="btn-submit" onclick="sendWhatsApp()" id="btnSendWA">إرسال الطلب في واتساب</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 LIONESS Store. All Rights Reserved. | WhatsApp: +212 7 26 45 00 27</p>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "212726450027";
+
+    const rates = {
+      MAD: { rate: 1, symbol: "MAD" },
+      USD: { rate: 0.10, symbol: "$" },
+      EUR: { rate: 0.092, symbol: "€" },
+      QAR: { rate: 0.36, symbol: "QAR" }
+    };
+
+    let currentLang = "ar";
+    let currentCurrency = "MAD";
+    let activeProduct = null;
+
+    const products = [
+      {
+        id: 1,
+        priceMAD: 199,
+        img: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80",
+        name: {
+          ar: "حقيبة يد فاخرة بنقشة ليوبارد",
+          fr: "Sac à main de luxe motif Léopard",
+          en: "Luxury Leopard Print Handbag"
+        },
+        desc: {
+          ar: "تصميم عصري أنيق بتفاصيل ذهبية مثالي للإطلالات اليومية والمناسبات.",
+          fr: "Design moderne et élégant avec finitions dorées pour toutes vos sorties.",
+          en: "Modern elegant design with golden accents for daily and evening looks."
+        }
+      },
+      {
+        id: 2,
+        priceMAD: 149,
+        img: "https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=600&q=80",
+        name: {
+          ar: "بخاخ زيت زجاجي 2 في 1 للطبخ",
+          fr: "Pulvérisateur d'huile en verre 2 en 1",
+          en: "2-in-1 Glass Olive Oil Sprayer & Dispenser"
+        },
+        desc: {
+          ar: "موزع وبخاخ زيت عملي للتحكم في الكمية أثناء الطهي وتحضير السلطات.",
+          fr: "Distributeur et spray d'huile pratique pour une cuisson saine et précise.",
+          en: "Practical oil sprayer and pourer for healthy cooking and salads."
+        }
+      },
+      {
+        id: 3,
+        priceMAD: 349,
+        img: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80",
+        name: {
+          ar: "آلة إسبريسو محمولة للسفر والعمل",
+          fr: "Machine à expresso portable de voyage",
+          en: "Portable Travel Espresso Maker"
+        },
+        desc: {
+          ar: "حضّر قهوة إسبريسو غنية في أي مكان بضغطة زر دون الحاجة لمقابس كهربائية.",
+          fr: "Préparez un expresso riche partout en un clic, idéal pour le bureau et les voyages.",
+          en: "Brew rich espresso anywhere with one button, ideal for travel and office."
+        }
+      },
+      {
+        id: 4,
+        priceMAD: 249,
+        img: "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?auto=format&fit=crop&w=600&q=80",
+        name: {
+          ar: "مكواة بخار محمولة وقابلة للطي",
+          fr: "Défroisseur vapeur portable et pliable",
+          en: "Foldable Handheld Garment Steamer"
+        },
+        desc: {
+          ar: "تسخين سريع خلال ثوانٍ لإزالة التجاعيد عن جميع أنواع الملابس بسهولة.",
+          fr: "Chauffage rapide en quelques secondes pour défroisser tous vos vêtements.",
+          en: "Fast heat-up in seconds to remove wrinkles from all fabrics effortlessly."
+        }
+      }
+    ];
+
+    const translations = {
+      ar: {
+        dir: "rtl",
+        heroTitle: "مرحباً بك في متجر LIONESS",
+        heroSubtitle: "تشكيلة مختارة بعناية من المنتجات العصرية والأنيقة مع توصيل دولي مباشر إلى باب منزلك.",
+        paymentBanner: "💳 الطلب عبر واتساب • الدفع المسبق عبر التحويل البنكي (CIH Bank) أو PayPal / تحويل دولي",
+        catalogTitle: "منتجاتنا المميزة",
+        orderBtn: "اطلب الآن",
+        modalTitle: "إتمام الطلب عبر واتساب",
+        lblProduct: "المنتج المختار",
+        lblName: "الاسم الكامل",
+        lblCity: "المدينة والدولة",
+        lblAddress: "العنوان الكامل",
+        lblPayMethod: "طريقة الدفع المفضلة",
+        modalNote: "ملاحظة: بعد إرسال الطلب في واتساب، سنزودك ببيانات الحساب (RIB / IBAN / PayPal) لتأكيد الدفع وشحن طلبك فوراً.",
+        btnSendWA: "إرسال الطلب في واتساب"
+      },
+      fr: {
+        dir: "ltr",
+        heroTitle: "Bienvenue chez LIONESS",
+        heroSubtitle: "Une sélection exclusive de produits tendance et élégants avec livraison internationale directe.",
+        paymentBanner: "💳 Commande via WhatsApp • Paiement anticipé par Virement Bancaire (CIH Bank) ou PayPal / International",
+        catalogTitle: "Nos Produits Vedettes",
+        orderBtn: "Commander",
+        modalTitle: "Finaliser la commande via WhatsApp",
+        lblProduct: "Produit sélectionné",
+        lblName: "Nom complet",
+        lblCity: "Ville et Pays",
+        lblAddress: "Adresse complète",
+        lblPayMethod: "Mode de paiement préféré",
+        modalNote: "Note : Après l'envoi sur WhatsApp, nous vous enverrons nos coordonnées (RIB / IBAN / PayPal) pour valider le paiement et expédier votre commande.",
+        btnSendWA: "Envoyer sur WhatsApp"
+      },
+      en: {
+        dir: "ltr",
+        heroTitle: "Welcome to LIONESS Store",
+        heroSubtitle: "Carefully curated trendy and elegant products with direct worldwide shipping to your door.",
+        paymentBanner: "💳 Order via WhatsApp • Prepayment via Bank Transfer (CIH Bank) or PayPal / International Transfer",
+        catalogTitle: "Featured Products",
+        orderBtn: "Order Now",
+        modalTitle: "Complete Order via WhatsApp",
+        lblProduct: "Selected Product",
+        lblName: "Full Name",
+        lblCity: "City & Country",
+        lblAddress: "Full Delivery Address",
+        lblPayMethod: "Preferred Payment Method",
+        modalNote: "Note: After sending your order on WhatsApp, we will share payment details (RIB / IBAN / PayPal) to confirm and ship your order immediately.",
+        btnSendWA: "Send Order on WhatsApp"
+      }
+    };
+
+    function formatPrice(priceMAD) {
+      const curr = rates[currentCurrency];
+      const converted = (priceMAD * curr.rate).toFixed(currentCurrency === "MAD" ? 0 : 2);
+      return `${converted} ${curr.symbol}`;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productsGrid");
+      const t = translations[currentLang];
+      grid.innerHTML = "";
+      products.forEach(p => {
+        const card = document.createElement("div");
+        card.className = "card";
+        card.innerHTML = `
+          <img src="${p.img}" alt="${p.name[currentLang]}">
+          <div class="card-body">
+            <div>
+              <h3 class="card-title">${p.name[currentLang]}</h3>
+              <p class="card-desc">${p.desc[currentLang]}</p>
+            </div>
+            <div class="card-footer">
+              <span class="price">${formatPrice(p.priceMAD)}</span>
+              <button class="btn-order" onclick="openModal(${p.id})">${t.orderBtn}</button>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function changeLang(lang) {
+      currentLang = lang;
+      const t = translations[lang];
+      document.documentElement.lang = lang;
+      document.documentElement.dir = t.dir;
+      document.getElementById("heroTitle").textContent = t.heroTitle;
+      document.getElementById("heroSubtitle").textContent = t.heroSubtitle;
+      document.getElementById("paymentBanner").textContent = t.paymentBanner;
+      document.getElementById("catalogTitle").textContent = t.catalogTitle;
+      document.getElementById("modalTitle").textContent = t.modalTitle;
+      document.getElementById("lblProduct").textContent = t.lblProduct;
+      document.getElementById("lblName").textContent = t.lblName;
+      document.getElementById("lblCity").textContent = t.lblCity;
+      document.getElementById("lblAddress").textContent = t.lblAddress;
+      document.getElementById("lblPayMethod").textContent = t.lblPayMethod;
+      document.getElementById("modalNote").textContent = t.modalNote;
+      document.getElementById("btnSendWA").textContent = t.btnSendWA;
+      renderProducts();
+    }
+
+    function changeCurrency(curr) {
+      currentCurrency = curr;
+      renderProducts();
+    }
+
+    function openModal(productId) {
+      activeProduct = products.find(p => p.id === productId);
+      document.getElementById("selectedProduct").value = `${activeProduct.name[currentLang]} (${formatPrice(activeProduct.priceMAD)})`;
+      document.getElementById("orderModal").classList.add("active");
+    }
+
+    function closeModal() {
+      document.getElementById("orderModal").classList.remove("active");
+    }
+
+    function sendWhatsApp() {
+      const name = document.getElementById("custName").value.trim();
+      const city = document.getElementById("custCity").value.trim();
+      const address = document.getElementById("custAddress").value.trim();
+      const payMethod = document.getElementById("payMethod").value;
+
+      if (!name || !city || !address) {
+        alert(currentLang === "ar" ? "يرجى ملء جميع الخانات لإتمام الطلب." : "Veuillez remplir tous les champs.");
+        return;
+      }
+
+      const productText = `${activeProduct.name[currentLang]} - ${formatPrice(activeProduct.priceMAD)}`;
+      const message =
+        `🛍️ *Nouvelle Commande - LIONESS*\n\n` +
+        `📦 *Produit:* ${productText}\n` +
+        `👤 *Client:* ${name}\n` +
+        `🌍 *Ville/Pays:* ${city}\n` +
+        `📍 *Adresse:* ${address}\n` +
+        `💳 *Paiement:* ${payMethod}`;
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank");
+      closeModal();
+    }
+
+    renderProducts();
+  </script>
+</body>
+</html>
