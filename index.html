@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRENDORA — Global Chic &amp; Smart Dropshipping</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            arabic: ['"Cairo"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            champagne: '#FDFBF7',
+            cream: '#F8F3EA',
+            espresso: '#1E1510',
+            umber: '#4A382B',
+            gold: '#C59B27',
+            goldLight: '#E5C35E',
+            leopardDark: '#2B1B12',
+            leopardSpot: '#5C3A21',
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    :root {
+      --whatsapp-number: "212726450027";
+    }
+    html[dir="rtl"] body {
+      font-family: "Cairo", "Plus Jakarta Sans", system-ui, sans-serif;
+    }
+
+    /* Motifs léopard haute couture subtils */
+    .leopard-pattern {
+      background-color: #261810;
+      background-image:
+        radial-gradient(ellipse 11px 7px at 18% 28%, rgba(197, 155, 39, 0.24) 68%, transparent 70%),
+        radial-gradient(ellipse 6px 4px at 21% 27%, rgba(253, 251, 247, 0.09) 60%, transparent 62%),
+        radial-gradient(ellipse 13px 8px at 62% 22%, rgba(139, 90, 43, 0.34) 68%, transparent 70%),
+        radial-gradient(ellipse 7px 5px at 59% 24%, rgba(253, 251, 247, 0.08) 60%, transparent 62%),
+        radial-gradient(ellipse 10px 7px at 84% 68%, rgba(197, 155, 39, 0.22) 68%, transparent 70%),
+        radial-gradient(ellipse 12px 8px at 38% 76%, rgba(139, 90, 43, 0.30) 68%, transparent 70%),
+        radial-gradient(ellipse 9px 6px at 72% 85%, rgba(197, 155, 39, 0.18) 68%, transparent 70%);
+      background-size: 96px 96px;
+    }
+
+    .leopard-soft {
+      background-color: #F7F1E5;
+      background-image:
+        radial-gradient(ellipse 10px 6px at 15% 25%, rgba(92, 58, 33, 0.075) 68%, transparent 70%),
+        radial-gradient(ellipse 5px 3px at 17% 24%, rgba(197, 155, 39, 0.11) 60%, transparent 62%),
+        radial-gradient(ellipse 12px 7px at 58% 35%, rgba(92, 58, 33, 0.065) 68%, transparent 70%),
+        radial-gradient(ellipse 9px 6px at 82% 72%, rgba(197, 155, 39, 0.095) 68%, transparent 70%),
+        radial-gradient(ellipse 11px 7px at 35% 82%, rgba(92, 58, 33, 0.07) 68%, transparent 70%);
+      background-size: 110px 110px;
+    }
+
+    .leopard-trim {
+      background: linear-gradient(90deg, #261810 0%, #6E4726 25%, #C59B27 50%, #6E4726 75%, #261810 100%);
+    }
+
+    .gold-shimmer {
+      background: linear-gradient(135deg, #D4AF37 0%, #F3D97E 48%, #B68A1E 100%);
+    }
+  </style>
+</head>
+<body class="bg-champagne text-espresso antialiased selection:bg-gold/30 selection:text-espresso">
+
+  <!-- Bandeau supérieur Léopard & Or -->
+  <div class="leopard-pattern text-champagne text-xs sm:text-sm py-2.5 px-4 border-b border-gold/40">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium">
+        <span class="inline-block px-2 py-0.5 rounded-full text-[11px] font-bold uppercase tracking-wider gold-shimmer text-espresso">
+          Leopard Edit
+        </span>
+        <span data-i18n="topBanner">Livraison mondiale • Paiement à la livraison (COD) disponible selon le pays</span>
+      </div>
+      <div class="flex items-center gap-3 text-goldLight font-medium">
+        <span>WhatsApp: +212 7 26 45 00 27</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barre de navigation -->
+  <header class="sticky top-0 z-40 bg-champagne/95 backdrop-blur border-b border-umber/15 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Logo TRENDORA -->
+      <a href="#" class="flex items-center gap-2.5 group">
+        <div class="w-10 h-10 rounded-full leopard-pattern border-2 border-gold flex items-center justify-center shadow">
+          <span class="font-display font-bold text-lg text-goldLight">T</span>
+        </div>
+        <div>
+          <span class="font-display font-extrabold text-xl sm:text-2xl tracking-wide text-espresso block leading-none">
+            TRENDORA
+          </span>
+          <span class="text-[10px] uppercase tracking-[0.22em] text-umber font-semibold">
+            Leopard Vibe Store
+          </span>
+        </div>
+      </a>
+
+      <!-- Navigation liens -->
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-umber">
+        <a href="#catalog" class="hover:text-espresso transition" data-i18n="navCatalog">Catalogue</a>
+        <a href="#importer" class="hover:text-espresso transition" data-i18n="navImport">Import AliExpress</a>
+        <a href="#shipping" class="hover:text-espresso transition" data-i18n="navShipping">Livraison &amp; COD</a>
+      </nav>
+
+      <!-- Sélecteurs Langue, Devise et Panier -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Langue -->
+        <select id="langSelect" aria-label="Language" class="bg-cream border border-umber/25 rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-semibold text-espresso focus:outline-none focus:border-gold cursor-pointer">
+          <option value="fr">FR</option>
+          <option value="en">EN</option>
+          <option value="ar">العربية</option>
+        </select>
+
+        <!-- Devise -->
+        <select id="currencySelect" aria-label="Currency" class="bg-cream border border-umber/25 rounded-lg px-2.5 py-1.5 text-xs sm:text-sm font-semibold text-espresso focus:outline-none focus:border-gold cursor-pointer">
+          <option value="USD">USD ($)</option>
+          <option value="EUR">EUR (€)</option>
+          <option value="QAR">QAR (ر.ق)</option>
+          <option value="MAD">MAD (د.م.)</option>
+        </select>
+
+        <!-- Bouton Panier -->
+        <button onclick="openCart()" class="relative inline-flex items-center gap-2 gold-shimmer text-espresso font-bold text-xs sm:text-sm px-3.5 py-2 rounded-xl shadow hover:opacity-95 transition cursor-pointer">
+          <span>🛒</span>
+          <span data-i18n="cartBtn">Panier</span>
+          <span id="cartCount" class="bg-espresso text-goldLight text-xs font-extrabold px-2 py-0.5 rounded-full">0</span>
+        </button>
+      </div>
+    </div>
+    <div class="h-1 w-full leopard-trim"></div>
+  </header>
+
+  <!-- Section Hero Leopard Vibe -->
+  <section class="relative overflow-hidden leopard-soft border-b border-umber/15">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-7 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-espresso text-goldLight text-xs font-bold tracking-wider uppercase shadow">
+          <span>✦</span>
+          <span data-i18n="heroBadge">Collection Internationale • Style Léopard &amp; Essentiels</span>
+        </div>
+
+        <h1 class="font-display text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold text-espresso leading-[1.12]">
+          <span data-i18n="heroTitle1">L'élégance audacieuse</span>
+          <span class="block italic text-leopardSpot mt-1" data-i18n="heroTitle2">livrée partout dans le monde.</span>
+        </h1>
+
+        <p class="text-umber text-base sm:text-lg max-w-2xl leading-relaxed" data-i18n="heroSubtitle">
+          Découvrez nos pièces tendance inspirées de l'esprit léopard chic et nos objets malins prêts à l'expédition internationale avec commande directe sur WhatsApp.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-3 pt-1">
+          <a href="#catalog" class="gold-shimmer text-espresso font-bold px-6 py-3.5 rounded-xl shadow-md hover:opacity-95 transition text-sm sm:text-base" data-i18n="heroCtaPrimary">
+            Découvrir la collection
+          </a>
+          <a href="#importer" class="bg-espresso text-champagne font-semibold px-5 py-3.5 rounded-xl shadow hover:bg-umber transition text-sm sm:text-base" data-i18n="heroCtaSecondary">
+            + Ajouter un produit AliExpress
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg">
+          <div class="bg-champagne/90 border border-umber/15 rounded-xl p-3 text-center">
+            <div class="font-display font-bold text-lg text-espresso">190+</div>
+            <div class="text-[11px] text-umber font-medium" data-i18n="statCountries">Pays desservis</div>
+          </div>
+          <div class="bg-champagne/90 border border-umber/15 rounded-xl p-3 text-center">
+            <div class="font-display font-bold text-lg text-espresso">FR / EN / AR</div>
+            <div class="text-[11px] text-umber font-medium" data-i18n="statLangs">Interface &amp; RTL</div>
+          </div>
+          <div class="bg-champagne/90 border border-umber/15 rounded-xl p-3 text-center">
+            <div class="font-display font-bold text-lg text-espresso">COD &amp; Card</div>
+            <div class="text-[11px] text-umber font-medium" data-i18n="statPay">Paiement flexible</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carte visuelle mise en avant Léopard -->
+      <div class="lg:col-span-5">
+        <div class="rounded-3xl p-3 leopard-pattern shadow-2xl border-2 border-gold/60">
+          <div class="bg-champagne rounded-2xl overflow-hidden">
+            <div class="relative h-64 sm:h-72 bg-cream flex items-center justify-center overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+                alt="Sac chic édition léopard et doré"
+                class="w-full h-full object-cover"
+              />
+              <span class="absolute top-3 start-3 leopard-pattern text-goldLight text-xs font-bold px-3 py-1 rounded-full border border-gold/50">
+                ★ Best-Seller Leopard
+              </span>
+            </div>
+            <div class="p-5 flex items-center justify-between gap-4">
+              <div>
+                <p class="text-xs uppercase tracking-widest text-gold font-bold" data-i18n="spotlightTag">Édition Signature</p>
+                <h2 class="font-display text-xl font-bold text-espresso" data-i18n="spotlightTitle">Sac Baguette Léopard &amp; Or</h2>
+                <p class="text-xs text-umber mt-0.5" data-i18n="spotlightDesc">Finition chic, léger et prêt pour l'expédition mondiale</p>
+              </div>
+              <button onclick="addToCart('prod-leopard-bag')" class="shrink-0 gold-shimmer text-espresso font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow cursor-pointer" data-i18n="addBtn">
+                Ajouter
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Catalogue Produits -->
+  <section id="catalog" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+      <div>
+        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold" data-i18n="catalogEyebrow">Sélection Curatée</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-espresso mt-1" data-i18n="catalogTitle">Catalogue Trendora</h2>
+      </div>
+
+      <!-- Filtres catégories -->
+      <div class="flex flex-wrap gap-2" id="categoryFilters">
+        <button data-cat="all" class="cat-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-espresso text-goldLight cursor-pointer" data-i18n="catAll">Tout</button>
+        <button data-cat="leopard" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cream text-espresso border border-umber/20 hover:border-gold cursor-pointer" data-i18n="catLeopard">Leopard Chic</button>
+        <button data-cat="home" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cream text-espresso border border-umber/20 hover:border-gold cursor-pointer" data-i18n="catHome">Maison &amp; Café</button>
+        <button data-cat="travel" class="cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cream text-espresso border border-umber/20 hover:border-gold cursor-pointer" data-i18n="catTravel">Voyage &amp; Style</button>
+      </div>
+    </div>
+
+    <div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"></div>
+  </section>
+
+  <!-- Importateur Produit AliExpress -->
+  <section id="importer" class="py-14 leopard-soft border-y border-umber/15">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl p-1 leopard-pattern shadow-xl">
+        <div class="bg-champagne rounded-[20px] p-6 sm:p-8">
+          <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+            <div>
+              <span class="inline-block px-3 py-1 rounded-full text-xs font-bold leopard-pattern text-goldLight border border-gold/40 mb-2">
+                AliExpress Quick Import
+              </span>
+              <h2 class="font-display text-2xl sm:text-3xl font-bold text-espresso" data-i18n="importTitle">
+                Importer un produit AliExpress dans ta boutique
+              </h2>
+              <p class="text-sm text-umber mt-1" data-i18n="importSubtitle">
+                Ajoute instantanément un article avec son prix fournisseur (en USD) et son prix de vente pour tester ta vitrine.
+              </p>
+            </div>
+          </div>
+
+          <form id="importForm" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold uppercase text-umber mb-1" data-i18n="impNameLabel">Nom du produit</label>
+              <input id="impName" type="text" required placeholder="Ex: Mini Fer à Lisser Sans Fil Léopard" class="w-full rounded-xl border border-umber/25 bg-cream px-3.5 py-2.5 text-sm text-espresso focus:outline-none focus:border-gold" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase text-umber mb-1" data-i18n="impCostLabel">Coût AliExpress (USD)</label>
+              <input id="impCost" type="number" step="0.01" min="0.5" value="8.50" required class="w-full rounded-xl border border-umber/25 bg-cream px-3.5 py-2.5 text-sm text-espresso focus:outline-none focus:border-gold" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase text-umber mb-1" data-i18n="impPriceLabel">Prix de vente (USD)</label>
+              <input id="impPrice" type="number" step="0.01" min="1" value="29.99" required class="w-full rounded-xl border border-umber/25 bg-cream px-3.5 py-2.5 text-sm text-espresso focus:outline-none focus:border-gold" />
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold uppercase text-umber mb-1" data-i18n="impCatLabel">Catégorie</label>
+              <select id="impCat" class="w-full rounded-xl border border-umber/25 bg-cream px-3.5 py-2.5 text-sm text-espresso focus:outline-none focus:border-gold">
+                <option value="leopard">Leopard Chic</option>
+                <option value="home">Maison &amp; Café</option>
+                <option value="travel">Voyage &amp; Style</option>
+              </select>
+            </div>
+
+            <div class="sm:col-span-2">
+              <label class="block text-xs font-bold uppercase text-umber mb-1" data-i18n="impImgLabel">Lien image (optionnel)</label>
+              <input id="impImg" type="url" placeholder="https://..." class="w-full rounded-xl border border-umber/25 bg-cream px-3.5 py-2.5 text-sm text-espresso focus:outline-none focus:border-gold" />
+            </div>
+
+            <div class="sm:col-span-2 lg:col-span-4 flex flex-wrap items-center justify-between gap-4 pt-2">
+              <div id="marginPreview" class="text-sm font-semibold text-umber">
+                Marge estimée : <span class="text-espresso font-bold">+$21.49 USD</span>
+              </div>
+              <button type="submit" class="gold-shimmer text-espresso font-bold px-6 py-3 rounded-xl shadow hover:opacity-95 transition text-sm cursor-pointer" data-i18n="impSubmitBtn">
+                Publier dans le catalogue
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Infos Livraison Internationale & COD -->
+  <section id="shipping" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-cream border border-umber/15 rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl leopard-pattern text-goldLight flex items-center justify-center font-bold mb-4">01</div>
+        <h3 class="font-display text-lg font-bold text-espresso mb-2" data-i18n="ship1Title">Commande Directe WhatsApp</h3>
+        <p class="text-sm text-umber leading-relaxed" data-i18n="ship1Desc">
+          Chaque commande génère un message complet envoyé directement sur +212 7 26 45 00 27 avec le pays, la ville, l'adresse et le mode de paiement du client.
+        </p>
+      </div>
+      <div class="bg-cream border border-umber/15 rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl leopard-pattern text-goldLight flex items-center justify-center font-bold mb-4">02</div>
+        <h3 class="font-display text-lg font-bold text-espresso mb-2" data-i18n="ship2Title">COD &amp; Expédition Mondiale</h3>
+        <p class="text-sm text-umber leading-relaxed" data-i18n="ship2Desc">
+          Compatible avec le paiement à la livraison (Cash on Delivery) sur les zones éligibles comme le Qatar et le Golfe, ainsi que les commandes internationales.
+        </p>
+      </div>
+      <div class="bg-cream border border-umber/15 rounded-2xl p-6">
+        <div class="w-10 h-10 rounded-xl leopard-pattern text-goldLight flex items-center justify-center font-bold mb-4">03</div>
+        <h3 class="font-display text-lg font-bold text-espresso mb-2" data-i18n="ship3Title">Devises &amp; Langues Multiples</h3>
+        <p class="text-sm text-umber leading-relaxed" data-i18n="ship3Desc">
+          Vos clients naviguent en français, anglais ou arabe et consultent les tarifs en USD, EUR, QAR ou MAD en un clic.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="leopard-pattern text-champagne border-t-4 border-gold">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm">
+      <div>
+        <span class="font-display font-bold text-xl text-goldLight">TRENDORA</span>
+        <p class="text-champagne/80 text-xs mt-1" data-i18n="footerCopy">© 2026 TRENDORA — Boutique Internationale Leopard Vibe.</p>
+      </div>
+      <a href="https://wa.me/212726450027" target="_blank" rel="noopener noreferrer" class="bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2.5 rounded-xl text-xs sm:text-sm transition">
+        WhatsApp Direct: +212 7 26 45 00 27
+      </a>
+    </div>
+  </footer>
+
+  <!-- Bouton flottant WhatsApp -->
+  <a
+    href="https://wa.me/212726450027?text=Bonjour%20TRENDORA%2C%20j%27ai%20une%20question%20sur%20vos%20produits."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="WhatsApp Support"
+    class="fixed bottom-5 end-5 z-40 w-14 h-14 rounded-full bg-emerald-600 hover:bg-emerald-500 text-white shadow-2xl flex items-center justify-center text-2xl transition hover:scale-105"
+  >
+    💬
+  </a>
+
+  <!-- Tiroir Panier & Formulaire Commande -->
+  <div id="cartDrawer" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-xs flex justify-end">
+    <div class="w-full max-w-md bg-champagne h-full flex flex-col justify-between shadow-2xl border-s border-gold/40">
+      <div class="p-5 border-b border-umber/15 flex items-center justify-between leopard-pattern text-champagne">
+        <h3 class="font-display text-xl font-bold text-goldLight" data-i18n="cartTitle">Votre Panier</h3>
+        <button onclick="closeCart()" class="text-champagne hover:text-goldLight text-xl font-bold px-2 cursor-pointer">✕</button>
+      </div>
+
+      <div id="cartItems" class="p-5 overflow-y-auto flex-1 space-y-3"></div>
+
+      <div class="p-5 border-t border-umber/15 bg-cream space-y-4">
+        <div class="flex items-center justify-between text-base font-bold text-espresso">
+          <span data-i18n="totalLabel">Total</span>
+          <span id="cartTotal" class="font-display text-xl">$0.00</span>
+        </div>
+
+        <form id="checkoutForm" class="space-y-2.5">
+          <input id="custName" type="text" required placeholder="Nom complet / Full Name" class="w-full rounded-xl border border-umber/25 bg-champagne px-3.5 py-2 text-sm text-espresso focus:outline-none focus:border-gold" />
+          <input id="custPhone" type="tel" required placeholder="Téléphone / WhatsApp client" class="w-full rounded-xl border border-umber/25 bg-champagne px-3.5 py-2 text-sm text-espresso focus:outline-none focus:border-gold" />
+          <div class="grid grid-cols-2 gap-2">
+            <select id="custCountry" class="rounded-xl border border-umber/25 bg-champagne px-3 py-2 text-sm text-espresso focus:outline-none focus:border-gold">
+              <option value="Qatar (Doha)">Qatar (Doha)</option>
+              <option value="Morocco (Maroc)">Morocco (Maroc)</option>
+              <option value="UAE (Émirats)">UAE (Émirats)</option>
+              <option value="Saudi Arabia">Saudi Arabia</option>
+              <option value="France">France</option>
+              <option value="United States">United States</option>
+              <option value="Canada">Canada</option>
+              <option value="Other International">Other International</option>
+            </select>
+            <select id="custPayment" class="rounded-xl border border-umber/25 bg-champagne px-3 py-2 text-sm text-espresso focus:outline-none focus:border-gold">
+              <option value="Cash on Delivery (COD)">COD (À la livraison)</option>
+              <option value="Card / Bank Transfer">Carte / Virement</option>
+            </select>
+          </div>
+          <input id="custAddress" type="text" required placeholder="Ville et adresse complète" class="w-full rounded-xl border border-umber/25 bg-champagne px-3.5 py-2 text-sm text-espresso focus:outline-none focus:border-gold" />
+
+          <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl shadow-md transition text-sm cursor-pointer" data-i18n="confirmOrderBtn">
+            Confirmer &amp; Envoyer sur WhatsApp
+          </button>
+        </form>
+
+        <div id="orderConfirmation" class="hidden p-3.5 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-950 text-xs space-y-2">
+          <p class="font-bold" data-i18n="orderReady">Commande prête ! Si WhatsApp ne s'est pas ouvert automatiquement :</p>
+          <a id="fallbackWaLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-block bg-emerald-600 text-white font-bold px-3.5 py-2 rounded-lg">
+            Ouvrir WhatsApp (+212 7 26 45 00 27)
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const WHATSAPP_NUMBER = "212726450027";
+
+    const CURRENCIES = {
+      USD: { symbol: "$", rate: 1, decimals: 2 },
+      EUR: { symbol: "€", rate: 0.92, decimals: 2 },
+      QAR: { symbol: "ر.ق ", rate: 3.64, decimals: 2 },
+      MAD: { symbol: " DH", rate: 10.05, decimals: 0, suffix: true },
+    };
+
+    const I18N = {
+      fr: {
+        dir: "ltr",
+        topBanner: "Livraison mondiale • Paiement à la livraison (COD) disponible selon le pays",
+        navCatalog: "Catalogue",
+        navImport: "Import AliExpress",
+        navShipping: "Livraison & COD",
+        cartBtn: "Panier",
+        heroBadge: "Collection Internationale • Style Léopard & Essentiels",
+        heroTitle1: "L'élégance audacieuse",
+        heroTitle2: "livrée partout dans le monde.",
+        heroSubtitle: "Découvrez nos pièces tendance inspirées de l'esprit léopard chic et nos objets malins prêts à l'expédition internationale avec commande directe sur WhatsApp.",
+        heroCtaPrimary: "Découvrir la collection",
+        heroCtaSecondary: "+ Ajouter un produit AliExpress",
+        statCountries: "Pays desservis",
+        statLangs: "Interface & RTL",
+        statPay: "Paiement flexible",
+        spotlightTag: "Édition Signature",
+        spotlightTitle: "Sac Baguette Léopard & Or",
+        spotlightDesc: "Finition chic, léger et prêt pour l'expédition mondiale",
+        addBtn: "Ajouter",
+        catalogEyebrow: "Sélection Curatée",
+        catalogTitle: "Catalogue Trendora",
+        catAll: "Tout",
+        catLeopard: "Leopard Chic",
+        catHome: "Maison & Café",
+        catTravel: "Voyage & Style",
+        importTitle: "Importer un produit AliExpress dans ta boutique",
+        importSubtitle: "Ajoute instantanément un article avec son prix fournisseur (en USD) et son prix de vente pour tester ta vitrine.",
+        impNameLabel: "Nom du produit",
+        impCostLabel: "Coût AliExpress (USD)",
+        impPriceLabel: "Prix de vente (USD)",
+        impCatLabel: "Catégorie",
+        impImgLabel: "Lien image (optionnel)",
+        impSubmitBtn: "Publier dans le catalogue",
+        ship1Title: "Commande Directe WhatsApp",
+        ship1Desc: "Chaque commande génère un message complet envoyé directement sur +212 7 26 45 00 27 avec le pays, la ville, l'adresse et le mode de paiement du client.",
+        ship2Title: "COD & Expédition Mondiale",
+        ship2Desc: "Compatible avec le paiement à la livraison (Cash on Delivery) sur les zones éligibles comme le Qatar et le Golfe, ainsi que les commandes internationales.",
+        ship3Title: "Devises & Langues Multiples",
+        ship3Desc: "Vos clients naviguent en français, anglais ou arabe et consultent les tarifs en USD, EUR, QAR ou MAD en un clic.",
+        footerCopy: "© 2026 TRENDORA — Boutique Internationale Leopard Vibe.",
+        cartTitle: "Votre Panier",
+        totalLabel: "Total",
+        confirmOrderBtn: "Confirmer & Envoyer sur WhatsApp",
+        orderReady: "Commande prête ! Si WhatsApp ne s'est pas ouvert automatiquement :",
+        emptyCart: "Votre panier est vide.",
+      },
+      en: {
+        dir: "ltr",
+        topBanner: "Worldwide shipping • Cash on Delivery (COD) available in eligible countries",
+        navCatalog: "Catalog",
+        navImport: "AliExpress Import",
+        navShipping: "Shipping & COD",
+        cartBtn: "Cart",
+        heroBadge: "Global Collection • Leopard Chic & Smart Essentials",
+        heroTitle1: "Bold luxury elegance",
+        heroTitle2: "delivered worldwide.",
+        heroSubtitle: "Explore chic leopard-inspired pieces and lightweight smart bestsellers ready for international delivery with instant WhatsApp order checkout.",
+        heroCtaPrimary: "Explore collection",
+        heroCtaSecondary: "+ Add AliExpress product",
+        statCountries: "Countries reached",
+        statLangs: "UI & RTL support",
+        statPay: "Flexible payment",
+        spotlightTag: "Signature Edit",
+        spotlightTitle: "Leopard & Gold Baguette Bag",
+        spotlightDesc: "Chic finish, lightweight build, ready for global dispatch",
+        addBtn: "Add",
+        catalogEyebrow: "Curated Drops",
+        catalogTitle: "Trendora Catalog",
+        catAll: "All",
+        catLeopard: "Leopard Chic",
+        catHome: "Home & Coffee",
+        catTravel: "Travel & Style",
+        importTitle: "Import an AliExpress product into your store",
+        importSubtitle: "Add an item with supplier cost (USD) and selling price to preview your store and profit margin.",
+        impNameLabel: "Product name",
+        impCostLabel: "AliExpress cost (USD)",
+        impPriceLabel: "Selling price (USD)",
+        impCatLabel: "Category",
+        impImgLabel: "Image URL (optional)",
+        impSubmitBtn: "Publish to catalog",
+        ship1Title: "Direct WhatsApp Orders",
+        ship1Desc: "Every checkout sends a full order summary straight to +212 7 26 45 00 27 with customer country, address, and payment choice.",
+        ship2Title: "COD & Global Delivery",
+        ship2Desc: "Supports Cash on Delivery in eligible regions like Qatar and the Gulf alongside international orders.",
+        ship3Title: "Multi-Currency & Languages",
+        ship3Desc: "Shoppers browse in French, English, or Arabic and switch prices across USD, EUR, QAR, or MAD.",
+        footerCopy: "© 2026 TRENDORA — Leopard Vibe Global Store.",
+        cartTitle: "Your Cart",
+        totalLabel: "Total",
+        confirmOrderBtn: "Confirm & Send via WhatsApp",
+        orderReady: "Order ready! If WhatsApp didn't open automatically:",
+        emptyCart: "Your cart is empty.",
+      },
+      ar: {
+        dir: "rtl",
+        topBanner: "شحن عالمي • الدفع عند الاستلام (COD) متوفر حسب الدولة",
+        navCatalog: "المنتجات",
+        navImport: "استيراد علي إكسبرس",
+        navShipping: "الشحن والدفع",
+        cartBtn: "السلة",
+        heroBadge: "تشكيلة عالمية • لمسة ليوبارد أنيقة ومنتجات ذكية",
+        heroTitle1: "أناقة جريئة وعصرية",
+        heroTitle2: "تصل إلى كل مكان.",
+        heroSubtitle: "اكتشف منتجات مختارة بطابع ليوبارد راقٍ ومنتجات عملية خفيفة للشحن الدولي مع إرسال الطلب مباشرة عبر واتساب.",
+        heroCtaPrimary: "تصفح التشكيلة",
+        heroCtaSecondary: "+ إضافة منتج علي إكسبرس",
+        statCountries: "دولة مشمولة",
+        statLangs: "لغات متعددة وRTL",
+        statPay: "خيارات دفع مرنة",
+        spotlightTag: "إصدار مميز",
+        spotlightTitle: "حقيبة ليوبارد ذهبية أنيقة",
+        spotlightDesc: "تصميم أنيق وخفيف وجاهز للشحن الدولي",
+        addBtn: "أضف",
+        catalogEyebrow: "مختارات مميزة",
+        catalogTitle: "كتالوج ترندورا",
+        catAll: "الكل",
+        catLeopard: "ليوبارد شيك",
+        catHome: "المنزل والقهوة",
+        catTravel: "السفر والأناقة",
+        importTitle: "أضف منتجاً من علي إكسبرس إلى متجرك",
+        importSubtitle: "أدخل اسم المنتج وتكلفة المورد وسعر البيع لتجربة إضافته مباشرة إلى المتجر.",
+        impNameLabel: "اسم المنتج",
+        impCostLabel: "سعر علي إكسبرس (USD)",
+        impPriceLabel: "سعر البيع (USD)",
+        impCatLabel: "التصنيف",
+        impImgLabel: "رابط الصورة (اختياري)",
+        impSubmitBtn: "نشر في الكتالوج",
+        ship1Title: "طلبات مباشرة عبر واتساب",
+        ship1Desc: "كل طلب يرسل ملخصاً كاملاً إلى الرقم +212 7 26 45 00 27 متضمناً الدولة والعنوان وطريقة الدفع.",
+        ship2Title: "الدفع عند الاستلام وشحن دولي",
+        ship2Desc: "يدعم الدفع عند الاستلام في المناطق المتاحة مثل قطر والخليج إلى جانب الطلبات الدولية.",
+        ship3Title: "عملات ولغات متعددة",
+        ship3Desc: "يتصفح العملاء بالعربية أو الفرنسية أو الإنجليزية مع تحويل الأسعار فوراً بين الدولار واليورو والريال القطري والدرهم.",
+        footerCopy: "© 2026 ترندورا — متجر عالمي بطابع ليوبارد.",
+        cartTitle: "سلة التسوق",
+        totalLabel: "المجموع",
+        confirmOrderBtn: "تأكيد وإرسال عبر واتساب",
+        orderReady: "الطلب جاهز! إذا لم يُفتح واتساب تلقائياً:",
+        emptyCart: "السلة فارغة حالياً.",
+      },
+    };
+
+    let products = [
+      {
+        id: "prod-leopard-bag",
+        cat: "leopard",
+        priceUSD: 34.99,
+        img: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=80",
+        names: {
+          fr: "Sac Baguette Léopard & Or",
+          en: "Leopard & Gold Baguette Bag",
+          ar: "حقيبة ليوبارد ذهبية أنيقة",
+        },
+        desc: {
+          fr: "Format compact chic avec détails dorés.",
+          en: "Chic compact silhouette with gold accents.",
+          ar: "تصميم عصري أنيق بلمسات ذهبية.",
+        },
+      },
+      {
+        id: "prod-oil-dispenser",
+        cat: "home",
+        priceUSD: 19.99,
+        img: "https://images.unsplash.com/photo-1584990347449-39b4aa02d0f1?auto=format&fit=crop&w=700&q=80",
+        names: {
+          fr: "Distributeur d'Huile 2-en-1",
+          en: "2-in-1 Oil Spray Dispenser",
+          ar: "بخاخ وموزع زيت ٢ في ١",
+        },
+        desc: {
+          fr: "Verse ou pulvérise l'huile avec précision.",
+          en: "Pour or mist cooking oil cleanly.",
+          ar: "سكب أو رش الزيت بدقة وسهولة.",
+        },
+      },
+      {
+        id: "prod-espresso",
+        cat: "home",
+        priceUSD: 44.99,
+        img: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=700&q=80",
+        names: {
+          fr: "Machine Expresso Portable",
+          en: "Portable Travel Espresso Maker",
+          ar: "ماكينة إسبريسو محمولة للسفر",
+        },
+        desc: {
+          fr: "Expresso chaud partout en voyage ou au bureau.",
+          en: "Rich espresso anywhere on the move.",
+          ar: "قهوة إسبريسو غنية في أي مكان.",
+        },
+      },
+      {
+        id: "prod-steamer",
+        cat: "travel",
+        priceUSD: 27.99,
+        img: "https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=700&q=80",
+        names: {
+          fr: "Mini Défrovisseur Pliable",
+          en: "Mini Foldable Garment Steamer",
+          ar: "مكواة بخار محمولة قابلة للطي",
+        },
+        desc: {
+          fr: "Léger et pliable, idéal pour la valise.",
+          en: "Compact foldable steamer for travel.",
+          ar: "خفيفة وقابلة للطي ومثالية للسفر.",
+        },
+      },
+    ];
+
+    let state = {
+      lang: "fr",
+      currency: "USD",
+      category: "all",
+      cart: [],
+    };
+
+    function formatPrice(usdAmount) {
+      const c = CURRENCIES[state.currency] || CURRENCIES.USD;
+      const val = (usdAmount * c.rate).toFixed(c.decimals);
+      return c.suffix ? `${val}${c.symbol}` : `${c.symbol}${val}`;
+    }
+
+    function applyTranslations() {
+      const t = I18N[state.lang] || I18N.fr;
+      document.documentElement.lang = state.lang;
+      document.documentElement.dir = t.dir;
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key]) el.textContent = t[key];
+      });
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productsGrid");
+      const t = I18N[state.lang] || I18N.fr;
+      const filtered = state.category === "all"
+        ? products
+        : products.filter((p) => p.cat === state.category);
+
+      grid.innerHTML = filtered.map((p) => {
+        const name = p.names[state.lang] || p.names.en || p.names.fr;
+        const desc = p.desc[state.lang] || p.desc.en || p.desc.fr;
+        return `
+          <article class="bg-cream rounded-2xl border border-umber/15 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col justify-between">
+            <div>
+              <div class="relative h-48 bg-champagne overflow-hidden">
+                <img src="${p.img}" alt="${name}" class="w-full h-full object-cover" onerror="this.src='https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80'" />
+                <span class="absolute top-2.5 start-2.5 leopard-pattern text-goldLight text-[10px] font-bold uppercase px-2.5 py-0.5 rounded-full border border-gold/40">
+                  ${p.cat}
+                </span>
+              </div>
+              <div class="p-4">
+                <h3 class="font-display font-bold text-base text-espresso">${name}</h3>
+                <p class="text-xs text-umber mt-1">${desc}</p>
+              </div>
+            </div>
+            <div class="px-4 pb-4 pt-2 flex items-center justify-between gap-2 border-t border-umber/10">
+              <span class="font-bold text-sm sm:text-base text-espresso">${formatPrice(p.priceUSD)}</span>
+              <button onclick="addToCart('${p.id}')" class="gold-shimmer text-espresso font-bold text-xs px-3.5 py-2 rounded-xl shadow hover:opacity-95 cursor-pointer">
+                ${t.addBtn}
+              </button>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function addToCart(id) {
+      const prod = products.find((p) => p.id === id);
+      if (!prod) return;
+      const existing = state.cart.find((item) => item.id === id);
+      if (existing) existing.qty += 1;
+      else state.cart.push({ id: prod.id, qty: 1 });
+      updateCartUI();
+      openCart();
+    }
+
+    function changeQty(id, delta) {
+      const item = state.cart.find((i) => i.id === id);
+      if (!item) return;
+      item.qty += delta;
+      if (item.qty <= 0) state.cart = state.cart.filter((i) => i.id !== id);
+      updateCartUI();
+    }
+
+    function getCartTotalUSD() {
+      return state.cart.reduce((sum, item) => {
+        const prod = products.find((p) => p.id === item.id);
+        return sum + (prod ? prod.priceUSD * item.qty : 0);
+      }, 0);
+    }
+
+    function updateCartUI() {
+      const countEl = document.getElementById("cartCount");
+      const itemsEl = document.getElementById("cartItems");
+      const totalEl = document.getElementById("cartTotal");
+      const t = I18N[state.lang] || I18N.fr;
+
+      const totalQty = state.cart.reduce((s, i) => s + i.qty, 0);
+      countEl.textContent = totalQty;
+      totalEl.textContent = formatPrice(getCartTotalUSD());
+
+      if (state.cart.length === 0) {
+        itemsEl.innerHTML = `<p class="text-sm text-umber text-center py-8">${t.emptyCart}</p>`;
+        return;
+      }
+
+      itemsEl.innerHTML = state.cart.map((item) => {
+        const prod = products.find((p) => p.id === item.id);
+        if (!prod) return "";
+        const name = prod.names[state.lang] || prod.names.en || prod.names.fr;
+        return `
+          <div class="flex items-center justify-between gap-3 bg-cream p-3 rounded-xl border border-umber/15">
+            <div class="min-w-0">
+              <div class="font-bold text-sm text-espresso truncate">${name}</div>
+              <div class="text-xs text-umber">${formatPrice(prod.priceUSD * item.qty)}</div>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <button onclick="changeQty('${item.id}', -1)" class="w-7 h-7 rounded-lg bg-champagne border border-umber/25 font-bold text-sm cursor-pointer">-</button>
+              <span class="text-xs font-bold px-1.5">${item.qty}</span>
+              <button onclick="changeQty('${item.id}', 1)" class="w-7 h-7 rounded-lg bg-champagne border border-umber/25 font-bold text-sm cursor-pointer">+</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function openCart() {
+      document.getElementById("cartDrawer").classList.remove("hidden");
+    }
+
+    function closeCart() {
+      document.getElementById("cartDrawer").classList.add("hidden");
+    }
+
+    document.getElementById("langSelect").addEventListener("change", (e) => {
+      state.lang = e.target.value;
+      applyTranslations();
+      renderProducts();
+      updateCartUI();
+    });
+
+    document.getElementById("currencySelect").addEventListener("change", (e) => {
+      state.currency = e.target.value;
+      renderProducts();
+      updateCartUI();
+    });
+
+    document.querySelectorAll(".cat-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-btn").forEach((b) => {
+          b.className = "cat-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-cream text-espresso border border-umber/20 hover:border-gold cursor-pointer";
+        });
+        btn.className = "cat-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-espresso text-goldLight cursor-pointer";
+        state.category = btn.getAttribute("data-cat");
+        renderProducts();
+      });
+    });
+
+    function updateMarginPreview() {
+      const cost = parseFloat(document.getElementById("impCost").value) || 0;
+      const price = parseFloat(document.getElementById("impPrice").value) || 0;
+      const diff = (price - cost).toFixed(2);
+      const sign = diff >= 0 ? "+" : "";
+      document.getElementById("marginPreview").innerHTML =
+        `Marge estimée : <span class="text-espresso font-bold">${sign}$${diff} USD</span>`;
+    }
+    document.getElementById("impCost").addEventListener("input", updateMarginPreview);
+    document.getElementById("impPrice").addEventListener("input", updateMarginPreview);
+
+    document.getElementById("importForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const name = document.getElementById("impName").value.trim();
+      const priceUSD = parseFloat(document.getElementById("impPrice").value);
+      const cat = document.getElementById("impCat").value;
+      const imgInput = document.getElementById("impImg").value.trim();
+      if (!name || isNaN(priceUSD)) return;
+
+      const newProd = {
+        id: "custom-" + Date.now(),
+        cat,
+        priceUSD,
+        img: imgInput || "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=700&q=80",
+        names: { fr: name, en: name, ar: name },
+        desc: {
+          fr: "Produit importé dans TRENDORA.",
+          en: "Imported product in TRENDORA.",
+          ar: "منتج مضاف إلى متجر ترندورا.",
+        },
+      };
+      products.unshift(newProd);
+      state.category = "all";
+      renderProducts();
+      e.target.reset();
+      document.getElementById("impCost").value = "8.50";
+      document.getElementById("impPrice").value = "29.99";
+      updateMarginPreview();
+      document.getElementById("catalog").scrollIntoView({ behavior: "smooth" });
+    });
+
+    document.getElementById("checkoutForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (state.cart.length === 0) return;
+
+      const orderId = "TRD-" + Math.floor(100000 + Math.random() * 900000);
+      const custName = document.getElementById("custName").value.trim();
+      const custPhone = document.getElementById("custPhone").value.trim();
+      const custCountry = document.getElementById("custCountry").value;
+      const custPayment = document.getElementById("custPayment").value;
+      const custAddress = document.getElementById("custAddress").value.trim();
+
+      const lines = state.cart.map((item) => {
+        const prod = products.find((p) => p.id === item.id);
+        const pName = prod ? (prod.names.fr || prod.names.en) : item.id;
+        return `- ${pName} x${item.qty} (${formatPrice((prod ? prod.priceUSD : 0) * item.qty)})`;
+      });
+
+      const message = [
+        `*Nouvelle Commande TRENDORA (${orderId})*`,
+        `Client: ${custName}`,
+        `Tél: ${custPhone}`,
+        `Pays: ${custCountry}`,
+        `Adresse: ${custAddress}`,
+        `Paiement: ${custPayment}`,
+        `Devise: ${state.currency}`,
+        `Produits:`,
+        ...lines,
+        `*Total: ${formatPrice(getCartTotalUSD())}*`,
+      ].join("\n");
+
+      const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      const confBox = document.getElementById("orderConfirmation");
+      const fallbackLink = document.getElementById("fallbackWaLink");
+      fallbackLink.href = waUrl;
+      confBox.classList.remove("hidden");
+
+      window.open(waUrl, "_blank", "noopener,noreferrer");
+    });
+
+    applyTranslations();
+    renderProducts();
+    updateCartUI();
+  </script>
+</body>
+</html>
